@@ -1,7 +1,7 @@
 # 1. Vista de contexto
 Representa las interacciones del sistema de gestión de proyectos con los usuarios y servicios externos. Permite visualizar cómo los usuarios se comunican con el sistema y cómo este gestiona la conexión con bases de dato
-[fLPDSzis4BtpL-oaXpOpaXqvJjpnU3HXP3bnnvPLIVquQ2O3aH2D60HK05HYT_gxUkylwmD0IfJjT1g79nABnRxTztR1DzOnuwfIqgNEkTGVSlvXe9NZdvrEx8rGAsPOIJbViagwCrX6hEIK6i5aoxvWsKrXTANoWPRQq7TduMdjI8tHdshZowF3eyC7Hd_uLDnnwlKUCtt9rrwpN7yIgg0bavOdBHFB75p-J0ZFsqSG_ZZiHPisE…-5.pdf](https://github.com/user-attachments/files/28339284/fLPDSzis4BtpL-oaXpOpaXqvJjpnU3HXP3bnnvPLIVquQ2O3aH2D60HK05HYT_gxUkylwmD0IfJjT1g79nABnRxTztR1DzOnuwfIqgNEkTGVSlvXe9NZdvrEx8rGAsPOIJbViagwCrX6hEIK6i5aoxvWsKrXTANoWPRQq7TduMdjI8tHdshZowF3eyC7Hd_uLDnnwlKUCtt9rrwpN7yIgg0bavOdBHFB75p-J0ZFsqSG_ZZiHPisE.-5.pdf)
-s u otros módulos de soporte.
+<img width="1363" height="546" alt="image" src="https://github.com/user-attachments/assets/f6e8fa27-3eee-4e43-be94-f7cc5a1459b4" />
+
 
  
 # 2. Vista lógica 
