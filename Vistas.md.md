@@ -1,8 +1,9 @@
 # 1. Vista de contexto
-Representa las interacciones del sistema de gestión de proyectos con los usuarios y servicios externos. Permite visualizar cómo los usuarios se comunican con el sistema y cómo este gestiona la conexión con bases de datos u otros módulos de soporte.
+Representa las interacciones del sistema de gestión de proyectos con los usuarios y servicios externos. Permite visualizar cómo los usuarios se comunican con el sistema y cómo este gestiona la conexión con bases de dato
+[fLPDSzis4BtpL-oaXpOpaXqvJjpnU3HXP3bnnvPLIVquQ2O3aH2D60HK05HYT_gxUkylwmD0IfJjT1g79nABnRxTztR1DzOnuwfIqgNEkTGVSlvXe9NZdvrEx8rGAsPOIJbViagwCrX6hEIK6i5aoxvWsKrXTANoWPRQq7TduMdjI8tHdshZowF3eyC7Hd_uLDnnwlKUCtt9rrwpN7yIgg0bavOdBHFB75p-J0ZFsqSG_ZZiHPisE…-5.pdf](https://github.com/user-attachments/files/28339284/fLPDSzis4BtpL-oaXpOpaXqvJjpnU3HXP3bnnvPLIVquQ2O3aH2D60HK05HYT_gxUkylwmD0IfJjT1g79nABnRxTztR1DzOnuwfIqgNEkTGVSlvXe9NZdvrEx8rGAsPOIJbViagwCrX6hEIK6i5aoxvWsKrXTANoWPRQq7TduMdjI8tHdshZowF3eyC7Hd_uLDnnwlKUCtt9rrwpN7yIgg0bavOdBHFB75p-J0ZFsqSG_ZZiHPisE.-5.pdf)
+s u otros módulos de soporte.
 
-<img width="1514" height="553" alt="ModeloDeContexto" src="https://github.com/user-attachments/assets/a5646f26-4530-450f-bf50-cd8e20835770" />
-
+ 
 # 2. Vista lógica 
 Describe la estructura lógica del sistema, mostrando los roles de los usuarios (Administrador, Líder de Proyecto, Empleado) y su relación con los proyectos, tareas y reportes. Ayuda a entender cómo fluye la información dentro de la plataforma.
 ![vistaLogica](https://github.com/user-attachments/assets/168b78dd-809f-4672-8314-5f77c1db3466)
