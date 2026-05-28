@@ -5,7 +5,7 @@ Plataforma web para crear, asignar, gestionar tareas y proyectos, con notificaci
 
 |IDENTIFICADOR|HISTORIA DE USUARIO|
 |-------------|-------------------|
-|[HU001](https://github.com/migueltovarb/ISWDISENO10196-4/issues/1)        |Registro de usuario|   
+|[HU001](https://github.com/ghosstbabby12/GameHub/issues/1)        |Registro de usuario|   
 |[HU002](https://github.com/migueltovarb/ISWDISENO10196-4/issues/2)        |Iniciar sesión    |   
 |[HU003](https://github.com/migueltovarb/ISWDISENO10196-4/issues/3)        |Crear un nuevo proyecto    |
 |[HU004](https://github.com/migueltovarb/ISWDISENO10196-4/issues/4)        |Editar proyecto     |
