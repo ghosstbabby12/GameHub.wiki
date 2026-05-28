@@ -12,4 +12,4 @@ Describe la estructura lógica del sistema, mostrando los roles de los usuarios 
 ![VistaDesarrollo](https://github.com/user-attachments/assets/1dfb3a6b-a1e3-49aa-a9d3-56726bb6945f)
 
 # 4. Vista de despliegue
-![Untitled (3)](https://github.com/user-attachments/assets/f54e20e0-d9da-448b-8632-0fba5ac8f12c)
+<img width="728" height="1046" alt="image" src="https://github.com/user-attachments/assets/aa246338-d878-4dd6-8934-c591a51afb0e" />
