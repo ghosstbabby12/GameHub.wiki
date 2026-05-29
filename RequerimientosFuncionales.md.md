@@ -1,17 +1,17 @@
 # ✅RequerimientosFuncionales
-##RF-01 · Autenticación y Registro
-##RF-01.1 — El sistema permite registrar un nuevo usuario con nombre, email y contraseña
-##RF-01.2 — El sistema permite iniciar sesión y retorna un access token JWT (1h) y un refresh token (7d)
-##RF-01.3 — El sistema renueva el access token usando el refresh token sin requerir nuevo login
-##RF-01.4 — El sistema permite cerrar sesión invalidando el refresh token en base de datos
-##RF-01.5 — El sistema permite cancelar el registro en cualquier momento antes de confirmarlo
-##RF-01.6 — El sistema muestra un mensaje de confirmación con cuenta regresiva (3s) tras registrarse exitosamente
-##RF-02 · Catálogo de Videojuegos
-##RF-02.1 — El sistema muestra todos los videojuegos disponibles en stock
-##RF-02.2 — El sistema permite buscar videojuegos por título
-##RF-02.3 — El sistema filtra videojuegos por categoría
-##RF-02.4 — El sistema filtra videojuegos por plataforma (PS5, XBOX, PC, SWITCH, MOBILE)
-##RF-02.5 — El sistema muestra el detalle de un videojuego: descripción, precio, plataforma y género
+## RF-01 · Autenticación y Registro
+* RF-01.1 — El sistema permite registrar un nuevo usuario con nombre, email y contraseña
+* RF-01.2 — El sistema permite iniciar sesión y retorna un access token JWT (1h) y un refresh token (7d)
+* RF-01.3 — El sistema renueva el access token usando el refresh token sin requerir nuevo login
+* RF-01.4 — El sistema permite cerrar sesión invalidando el refresh token en base de datos
+* RF-01.5 — El sistema permite cancelar el registro en cualquier momento antes de confirmarlo
+* RF-01.6 — El sistema muestra un mensaje de confirmación con cuenta regresiva (3s) tras registrarse exitosamente
+* RF-02 · Catálogo de Videojuegos
+* RF-02.1 — El sistema muestra todos los videojuegos disponibles en stock
+* RF-02.2 — El sistema permite buscar videojuegos por título
+* RF-02.3 — El sistema filtra videojuegos por categoría
+* RF-02.4 — El sistema filtra videojuegos por plataforma (PS5, XBOX, PC, SWITCH, MOBILE)
+* RF-02.5 — El sistema muestra el detalle de un videojuego: descripción, precio, plataforma y género
 ##RF-03 · Gestión de Categorías
 RF-03.1 — El sistema lista todas las categorías disponibles
 RF-03.2 — El administrador puede crear, editar y eliminar categorías desde el panel
