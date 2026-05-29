@@ -35,7 +35,6 @@
 | Recurso | Descripción |
 |---|---|
 | 📁 [Base de Datos](./BaseDeDatos.md) | Modelo relacional PostgreSQL |
-| 📍 [API Endpoints](./API.md) | Endpoints REST documentados |
 
 ---
 
