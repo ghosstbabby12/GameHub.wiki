@@ -19,3 +19,8 @@ describe cómo está organizado internamente el software desde la perspectiva de
 
 # 5. Vista de despliegue
 <img width="728" height="1046" alt="image" src="https://github.com/user-attachments/assets/aa246338-d878-4dd6-8934-c591a51afb0e" />
+
+
+# DIAGRAMA DE CLASES
+<img width="1986" height="2393" alt="image" src="https://github.com/user-attachments/assets/6e703d28-dc67-4b0d-bcff-e98e2b8d8a55" />
+
