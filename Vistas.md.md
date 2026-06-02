@@ -27,5 +27,8 @@ describe cómo está organizado internamente el software desde la perspectiva de
 # Flujo de Compra Completo - GameHub
 <img width="2387" height="2850" alt="image" src="https://github.com/user-attachments/assets/64a21043-e04c-47ff-b5cc-93b94b77d96f" />
 
+<img width="2047" height="893" alt="image" src="https://github.com/user-attachments/assets/5c48e2d1-873e-4ee9-9d86-dd5cf334106d" />
+
+
 
 
