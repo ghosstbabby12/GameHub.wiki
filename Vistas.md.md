@@ -9,8 +9,7 @@ En esta vista se representa cómo está organizado el conocimiento del sistema y
 
 # 3. Vista funcional
 La vista funcional de GameHub representa las funcionalidades que el sistema ofrece a cada actor del negocio.
-Describe cómo visitantes, clientes y administradores interactúan con la plataforma mediante procesos como autenticación, exploración del catálogo, gestión del carrito, compras y administración de pedidos.
-<img width="3562" height="1098" alt="image" src="https://github.com/user-attachments/assets/99ca5a04-6943-4acc-b1e5-9e710f07056f" />
+<img width="1447" height="615" alt="image" src="https://github.com/user-attachments/assets/0296c6c0-46b4-4c3a-a735-8657715e8d2b" />
 
 
 # 4. Vista de desarrollo
