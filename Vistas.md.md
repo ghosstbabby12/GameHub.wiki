@@ -5,7 +5,7 @@ Representa las interacciones del sistema de gestión de proyectos con los usuari
  
 # 2. Vista conceptual
 En esta vista se representa cómo está organizado el conocimiento del sistema y cómo interactúan las entidades principales dentro del dominio de la aplicación.
-<img width="1814" height="1327" alt="image" src="https://github.com/user-attachments/assets/01ecfeec-fb66-4463-84ab-36bab8cca3c4" />
+<img width="1321" height="1052" alt="image" src="https://github.com/user-attachments/assets/43a8e772-06c8-4e37-82cd-9cc17c94f86b" />
 
 # 3. Vista funcional
 La vista funcional de GameHub representa las funcionalidades que el sistema ofrece a cada actor del negocio.
