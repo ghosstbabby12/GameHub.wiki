@@ -21,18 +21,13 @@ describe cómo está organizado internamente el software desde la perspectiva de
 
 
 # DIAGRAMA DE CLASES
-<img width="8698" height="1773" alt="image" src="https://github.com/user-attachments/assets/4f632e07-a5fc-4777-8710-069adead64f4" />
-
-
-
-# Flujo de Compra Completo - GameHub
-<img width="2387" height="2850" alt="image" src="https://github.com/user-attachments/assets/64a21043-e04c-47ff-b5cc-93b94b77d96f" />
+<img width="981" height="352" alt="image" src="https://github.com/user-attachments/assets/ae51fac2-352f-4729-90cb-a967b160f3ac" />
+<img width="977" height="352" alt="image" src="https://github.com/user-attachments/assets/e91e6762-c227-49fa-bee7-1a52f65ca164" />
 
 
 
 
 
 
-<img width="1447" height="615" alt="image" src="https://github.com/user-attachments/assets/0296c6c0-46b4-4c3a-a735-8657715e8d2b" />
 
 
