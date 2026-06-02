@@ -27,14 +27,9 @@ describe cómo está organizado internamente el software desde la perspectiva de
 # Flujo de Compra Completo - GameHub
 <img width="2387" height="2850" alt="image" src="https://github.com/user-attachments/assets/64a21043-e04c-47ff-b5cc-93b94b77d96f" />
 
-<img width="2047" height="893" alt="image" src="https://github.com/user-attachments/assets/5c48e2d1-873e-4ee9-9d86-dd5cf334106d" />
-<img width="3944" height="1519" alt="image" src="https://github.com/user-attachments/assets/6f297f8b-57d4-4a9f-bf57-4d6b813ef07c" />
-<img width="3944" height="1519" alt="image" src="https://github.com/user-attachments/assets/6f297f8b-57d4-4a9f-bf57-4d6b813ef07c" />
 
 
 
-<img width="3944" height="1519" alt="image" src="https://github.com/user-attachments/assets/0b4d43c8-1032-4baf-9891-02efca66bfda" />
-<img width="3944" height="1519" alt="image" src="https://github.com/user-attachments/assets/0b4d43c8-1032-4baf-9891-02efca66bfda" />
 
 
 <img width="1447" height="615" alt="image" src="https://github.com/user-attachments/assets/0296c6c0-46b4-4c3a-a735-8657715e8d2b" />
