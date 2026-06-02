@@ -37,4 +37,6 @@ describe cómo está organizado internamente el software desde la perspectiva de
 <img width="3944" height="1519" alt="image" src="https://github.com/user-attachments/assets/0b4d43c8-1032-4baf-9891-02efca66bfda" />
 
 
+<img width="1447" height="615" alt="image" src="https://github.com/user-attachments/assets/0296c6c0-46b4-4c3a-a735-8657715e8d2b" />
+
 
