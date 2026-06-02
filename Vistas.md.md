@@ -21,7 +21,7 @@ describe cómo está organizado internamente el software desde la perspectiva de
 
 
 # DIAGRAMA DE CLASES
-<img width="4096" height="1772" alt="image" src="https://github.com/user-attachments/assets/3b07b499-77a7-4313-992a-6bb3f80ca41f" />
+<img width="8698" height="1773" alt="image" src="https://github.com/user-attachments/assets/4f632e07-a5fc-4777-8710-069adead64f4" />
 
 
 
